@@ -133,7 +133,7 @@ curl -X 'POST' \
 ```bash 
 curl -X 'POST' \
   'http://your-provider.domain.io:8082/blockchain/models' \
-  -H 'authorization: Basic YWRtaW46UXFXQnJpRWZaUDM5ZVpzS3hjc0U2ZWd4aXFpOWFONXM=' \
+  -H 'authorization: Basic <base64(admin:your-proxy-router-password)>' \
   -H 'accept: application/json' \
   -H 'Content-Type: application/json' \
   -d '{
